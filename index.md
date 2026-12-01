@@ -48,13 +48,14 @@ zimní semestr 2026/2027
   ([handout](2026/sav26-abstract-interpretation-handout.pdf))
 * [Deduktivní verifikace](2026/sav26-deductive-verification.pdf)
   ([handout](2026/sav26-deductive-verification-handout.pdf))
+* [Analýza toku dat, ukazatelové analýzy](2026/sav26-dataflow-analysis.pdf)
+  ([handout](2026/sav26-dataflow-analysis-handout.pdf))
 
-další přednášky budou průběžně doplňovány
+<!-- další přednášky budou průběžně doplňovány -->
 
 <!--
 *  + [příklad na procvičení predikátové abstrakce](OLD-2025/Lectures/2025/SAV-priklad-predikatova-abstrakce.pdf)
  [redukovaný produkt (F. Nečas)](OLD-2025/Lectures/2025/reduced-product.pdf) + [příklad na procvičení abstraktní interpretace](OLD-2025/Lectures/2025/SAV-priklad-abstraktni-interpretace.pdf)
-* [Analýza toku dat, ukazatelové analýzy](OLD-2025/Lectures/2025/sav-lecture-10.pdf) + [příklad na procvičení analýzy toku dat](OLD-2025/Lectures/2025/SAV-priklad-analyza-toku-dat.pdf)
 -->
 
 ### Demonstrační příklady -- mimo již výše uvedené
