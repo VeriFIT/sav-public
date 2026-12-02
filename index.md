@@ -81,13 +81,15 @@ Informace o projektu budou k dispozici.
 
 * Do **22. 11. 2026 je nutno registrovat nástroje**, na které se jednotliví studenti zaměří (jde zejména o kontrolu toho, zda se projekt zaměřený na daný nástroj dá rozumně řešit---pokud si vyberete triviální nástroj, budete zřejmě mít problémy o něm něco zajímavého sepsat). Registraci proveďte [zasláním e-mailu O. Lengálovi](mailto:lengal@fit.vutbr.cz?subject=%5BSAV-26%5D%20Registrace%20projektu).
 
-* Termín odevzdání vypracované technické zprávy v pdf přes IS VUT/Moodle **BUDE UPŘESNĚN**.  <!-- **19. 12. 2025 12:00 CET**. -->
+* Projekt bude obhajován formou **prezentace** ve dvou možných termínech (bez omezení kapacity), které **BUDOU UPŘESNĚNY**.  Plán je mít jeden před prvním termínem zkoušky a druhý na konci zkouškového.  Podotýkám, že v předmětu je nutný zápočet z projektu, takže při volbě druhého termínu hrozí nebezpečí, že i s úspěšně zvládnutou zkouškou při nedostatečně zpracovaném projektu předmětem neprojdete.
+
+* Termín odevzdání vypracované technické zprávy v pdf přes IS VUT/Moodle **BUDE UPŘESNĚN** (počítejte zhruba týden před prezentací).  <!-- **19. 12. 2025 12:00 CET**. -->
 
 * Průběžně doplňovaný seznam zaregistrovaných studentů pro řešení projektu je uveden [ZDE](https://www.fit.vut.cz/study/course/SAV/private/Projekt-SAV-2026.txt).
 
 * **Prémiové body** (až 10 za vynikající výkon): Analýza zaměřená na kód Linuxového jádra (či jiného otevřeného OS) či některého reálného open source software, zejména v případě nalezení reálných nareportovaných chyb.  Možnost kombinace s AI.
 
-* **Odevzdání projektu:** přes elearning (Moodle) VUT. Odevzdat je nutno pdf soubor technické zprávy a volitelně zip/tgz s provedenými experimenty a jejich výsledky.
+* **Odevzdání projektu:** přes elearning (Moodle) VUT. Odevzdat je nutno pdf soubor technické zprávy a volitelně archív s provedenými experimenty a jejich výsledky.
 
 ---
 
